@@ -26,21 +26,21 @@ const SERVICES: Service[] = [
   },
   {
     icon: TbDatabase,
-    title: 'Data Engineering & Analytics',
+    title: 'Data & Analytics Features',
     description:
-      'Hands-on experience with large-scale data systems — ETL pipelines, data warehousing, and analytics dashboards for data-intensive products.',
+      'Analytics dashboards, PostgreSQL query tuning, and natural-language querying over business data — built for products where the data is the value.',
   },
   {
     icon: TbDeviceMobile,
     title: 'Mobile App Development',
     description:
-      'Cross-platform mobile apps built end-to-end with React Native, from architecture through app store release.',
+      'Cross-platform companion apps in React Native (Expo) that share a backend with your web product — events, messaging, and live location.',
   },
   {
     icon: TbBug,
     title: 'QA & Test Automation',
     description:
-      'Dedicated test automation and quality engineering on every project — not developers testing their own code, but a real automation practice.',
+      'Our founder started in QA automation, so tests are part of the work, not an afterthought — test-first APIs, Selenium and Capybara suites, and CI from day one.',
   },
   {
     icon: TbBulb,

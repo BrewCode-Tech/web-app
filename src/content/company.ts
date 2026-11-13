@@ -25,7 +25,7 @@ export const CONTENT_UPDATED = '2026-11-04'
  * Hours we are reliably online, in IST (UTC+5:30, no daylight saving).
  * Drives the timezone-overlap widget. Use 24h numbers; fractional hours are fine (21.5 = 9:30 PM).
  */
-export const WORK_HOURS_IST = { start: 11, end: 21 }
+export const WORK_HOURS_IST = { start: 14, end: 23 }
 
 export interface Founder {
   name: string
@@ -43,7 +43,7 @@ export const FOUNDER: Founder = {
   photo: '/founder.jpg',
   linkedin: 'https://www.linkedin.com/in/mathi-s/',
   github: 'https://github.com/mathi1322',
-  note: "When you work with Brew Code Tech, you talk to me — not a sales rep. I scope the work, write the code, and stay accountable for every release. When a project needs more hands, I bring in engineers I've already shipped production systems with.",
+  note: "When you work with Brew Code Tech, you talk to me — not a sales rep. I scope the work, write the code, and stay accountable for every release. When a project needs more hands, I bring in engineers I've vetted personally, and I stay on to lead them.",
 }
 
 export interface Testimonial {
@@ -52,8 +52,33 @@ export interface Testimonial {
   role: string
 }
 
-// Add real quotes only. The testimonials section is hidden while this is empty.
-export const TESTIMONIALS: Testimonial[] = []
+// Real quotes only. The section is hidden while this is empty.
+// These are LinkedIn recommendations for the founder from work BEFORE Brew Code Tech (Nov 2026),
+// excerpted word for word ("…" marks a cut). They are not Brew Code Tech client testimonials,
+// and the section copy says so. Client companies stay unnamed. Add Brew Code Tech client quotes
+// here as they come in, and update the section heading in Testimonials.tsx then.
+export const RECOMMENDATIONS_URL = 'https://www.linkedin.com/in/mathi-s/details/recommendations/'
+
+export const TESTIMONIALS: Testimonial[] = [
+  {
+    quote:
+      'Mathi consistently produced excellent work that significantly contributed to our goals. They demonstrated a deep understanding of our project needs and always delivered high-quality, impactful results. … Their ability to handle every detail with care and clear communication made our partnership incredibly seamless.',
+    name: 'Josh Taylor',
+    role: 'Project & Product Leader · US client-side lead on the bid management platform',
+  },
+  {
+    quote:
+      'He was someone I could depend on to take ownership of his work, work through challenges, and deliver results. … I would highly recommend him to any organization looking for a skilled, dependable, and hardworking software engineer with a strong understanding of software quality.',
+    name: 'James Butler',
+    role: 'Director, QA Engineering · Managed Mathi directly on the social media analytics platform',
+  },
+  {
+    quote:
+      'What stands out about Mathivanan is the ability to think strategically while still moving fast. They’re a go-getter who isn’t afraid to take bold decisions, step up, and take ownership.',
+    name: 'Robinson Ponraj',
+    role: 'Full Stack & Data Systems · Senior engineer at the founder’s previous company',
+  },
+]
 
 export interface Source {
   label: string

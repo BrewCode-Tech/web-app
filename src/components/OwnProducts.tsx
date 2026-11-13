@@ -1,11 +1,12 @@
 import { useRef } from 'react'
 import { m as motion, useInView } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import { TbArrowUpRight } from 'react-icons/tb'
 import { PRODUCTS, type Product } from '../content/products'
 import { fadeUp, inViewConfig, stagger, staggerItem } from '../lib/motion'
 import SectionHeader from './SectionHeader'
 
-function ProductCard({ icon: Icon, title, kind, summary, details, stack, url }: Product) {
+function ProductCard({ icon: Icon, title, kind, summary, details, stack, url, teaser }: Product & { teaser?: boolean }) {
   return (
     <motion.li
       variants={staggerItem}
@@ -21,7 +22,7 @@ function ProductCard({ icon: Icon, title, kind, summary, details, stack, url }: 
       <div className="flex flex-col gap-2">
         <h3 className="font-heading text-lg font-semibold text-white">{title}</h3>
         <p className="text-sm font-medium leading-relaxed text-white/90">{summary}</p>
-        <p className="text-sm leading-relaxed text-secondary">{details}</p>
+        {!teaser && <p className="text-sm leading-relaxed text-secondary">{details}</p>}
       </div>
 
       <div className="mt-auto flex flex-wrap items-center justify-between gap-4 border-t border-white/5 pt-5">
@@ -52,9 +53,11 @@ function ProductCard({ icon: Icon, title, kind, summary, details, stack, url }: 
 interface OwnProductsProps {
   /** Render as the page's main section (h1 heading, clears the fixed navbar). */
   asPage?: boolean
+  /** Home-page teaser: one-line summaries only, plus a link to /products. */
+  teaser?: boolean
 }
 
-function OwnProducts({ asPage = false }: OwnProductsProps) {
+function OwnProducts({ asPage = false, teaser = false }: OwnProductsProps) {
   const ref = useRef<HTMLDivElement>(null)
   const inView = useInView(ref, inViewConfig)
 
@@ -83,9 +86,17 @@ function OwnProducts({ asPage = false }: OwnProductsProps) {
           className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3"
         >
           {PRODUCTS.map((product) => (
-            <ProductCard key={product.title} {...product} />
+            <ProductCard key={product.title} {...product} teaser={teaser} />
           ))}
         </motion.ul>
+
+        {teaser && (
+          <p className="mt-8 text-center text-sm">
+            <Link to="/products" className="font-medium text-white transition-colors hover:text-accent">
+              More about our products →
+            </Link>
+          </p>
+        )}
       </div>
     </section>
   )

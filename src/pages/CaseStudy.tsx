@@ -99,8 +99,9 @@ export function Component() {
               </ul>
             </div>
             <p className="rounded-2xl border border-white/5 bg-surface p-6 text-xs leading-relaxed text-secondary">
-              Client details are withheld out of respect for confidentiality. We&apos;re happy to walk you
-              through this work in more depth on a call.
+              This is our founder&apos;s work as an employee of a previous company, not a Brew Code Tech
+              client engagement. Client details are withheld out of respect for confidentiality.
+              We&apos;re happy to walk you through it in more depth on a call.
             </p>
             <p className="px-1 text-xs text-secondary">
               Last updated{' '}

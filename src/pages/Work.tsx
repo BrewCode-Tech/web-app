@@ -7,8 +7,8 @@ export function Component() {
     <>
       <Seo
         path="/work"
-        title="Our Work"
-        description="Production systems our founder and network have built — analytics platforms ingesting billions of events a day, AI analytics, sales automation, and enterprise integrations."
+        title="Founder Experience"
+        description="Production systems our founder built for US clients before starting Brew Code Tech — AI sales automation, enterprise ERP integrations, social media analytics, and a local discovery platform."
       />
       <Portfolio asPage />
       <CtaBanner />

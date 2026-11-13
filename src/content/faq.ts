@@ -29,12 +29,12 @@ export const FAQ: FaqItem[] = [
   {
     question: 'Who will actually work on my project?',
     answer:
-      'The founder leads every engagement personally and writes code. When a project needs more capacity — QA automation, data, DevOps, or extra full-stack hands — we bring in engineers from our network who have shipped production systems with us before. You meet everyone before they start.',
+      'The founder leads every engagement personally and writes code. When a project needs more capacity — QA automation, data, DevOps, or extra full-stack hands — we add engineers the founder vets personally, through a technical interview and a paid trial task. You meet everyone before they start.',
   },
   {
     question: 'Can we start with just one engineer and grow later?',
     answer:
-      'Yes — that is the most common way teams work with us. You start with the founder on your product, and when you need more capacity we add engineers from our network, one role at a time. The founder stays on and leads them, so nothing is lost as the team grows.',
+      'Yes — that is how we are set up to work. You start with the founder on your product, and when you need more capacity we add vetted engineers, one role at a time. The founder stays on and leads them, so nothing is lost as the team grows.',
   },
   {
     question: 'What if an engineer leaves mid-project?',

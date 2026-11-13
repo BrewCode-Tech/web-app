@@ -17,7 +17,7 @@ const ROLES: Role[] = [
     icon: TbClipboardList,
     title: 'Business Analysis & Client Support',
     description:
-      'Requirements analysis and stakeholder alignment, from engineers with real enterprise product delivery behind them — so what gets built matches what you actually need.',
+      'Requirements analysis and stakeholder alignment, so what gets built matches what you actually need.',
   },
   {
     icon: TbCode,
@@ -29,7 +29,7 @@ const ROLES: Role[] = [
     icon: TbServerCog,
     title: 'Backend, Data & DevOps',
     description:
-      'Engineers who have run production systems holding hundreds of terabytes — query optimization, cloud infrastructure, and the deployment pipelines that keep releases safe.',
+      'Query optimization, cloud infrastructure, and the deployment pipelines that keep releases safe.',
   },
   {
     icon: TbTestPipe,
@@ -50,13 +50,13 @@ function Network() {
           initial="hidden"
           animate={inView ? 'visible' : 'hidden'}
           variants={fadeUp}
-          eyebrow="Our Network"
+          eyebrow="Growing the Team"
           heading={
             <>
               Start Lean, <span className="text-accent">Scale With People We Trust</span>
             </>
           }
-          description="Every engagement is founder-led. When your project needs more hands, we bring in engineers we have shipped production systems with before — not strangers from a job board. You meet each one before they join."
+          description="Every engagement is founder-led. When your project needs more hands, we add engineers the founder vets personally — technical interview, paid trial task, code review — and you meet each one before they join."
         />
 
         <motion.ul

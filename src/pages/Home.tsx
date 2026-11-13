@@ -3,6 +3,7 @@ import CostCompare from '../components/CostCompare'
 import CtaBanner from '../components/CtaBanner'
 import Founder from '../components/Founder'
 import Hero from '../components/Hero'
+import OwnProducts from '../components/OwnProducts'
 import Portfolio from '../components/Portfolio'
 import ProofStrip from '../components/ProofStrip'
 import Seo from '../components/Seo'
@@ -22,6 +23,7 @@ export function Component() {
       <ProofStrip />
       <Services />
       <Portfolio limit={3} />
+      <OwnProducts teaser />
       <BrewPromise linkToDetails />
       <TimezoneOverlap />
       <Founder />

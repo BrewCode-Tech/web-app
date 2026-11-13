@@ -10,8 +10,8 @@ interface Stat {
 }
 
 const STATS: Stat[] = [
-  { value: 5, suffix: '', label: 'Production platforms shipped' },
-  { value: 280, suffix: '+ TB', label: 'Largest dataset we have run' },
+  { value: 5, suffix: '+ yrs', label: 'Building for US clients' },
+  { value: 4, suffix: '', label: 'Engineers led on a US platform' },
   { value: 12, suffix: '+', label: 'Core technologies' },
   { value: 100, suffix: '%', label: 'Founder-led engagements' },
 ]
@@ -82,16 +82,16 @@ function About({ asPage = false }: AboutProps) {
               A Small Studio, <br className="hidden sm:block" /> Built on Big Systems
             </Heading>
             <motion.p variants={fadeUp} className="mt-5 text-sm leading-relaxed text-secondary sm:text-base">
-              Brew Code Tech is a founder-led software studio in India. Our founder and the
-              engineers in our network have spent years inside production software — analytics
-              platforms ingesting billions of events a day, AI-powered automation, and enterprise
-              systems — much of it working remotely for clients abroad. We know what makes remote
-              work go right, and what makes it go wrong.
+              Brew Code Tech is a founder-led software studio in India. Our founder has spent 5+
+              years building production software for US clients — social media analytics,
+              AI-powered sales automation, and enterprise integrations — most recently leading a
+              team of four as the link between US stakeholders and engineers in India. We know what
+              makes remote work go right, and what makes it go wrong.
             </motion.p>
             <motion.p variants={fadeUp} className="mt-4 text-sm leading-relaxed text-secondary sm:text-base">
               So we stay deliberately small: you work directly with the person building your
-              product, you own every line of code from day one, and we only scale the team with
-              engineers we have already shipped with.
+              product, you own every line of code from day one, and the team only grows with
+              engineers the founder has vetted and you have met.
             </motion.p>
           </motion.div>
 

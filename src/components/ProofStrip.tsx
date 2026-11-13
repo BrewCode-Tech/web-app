@@ -2,12 +2,12 @@ import { useRef } from 'react'
 import { m as motion, useInView } from 'framer-motion'
 import { inViewConfig, stagger, staggerItem } from '../lib/motion'
 
-// Real figures from the case studies in src/content/caseStudies.ts.
+// The founder's track record — every figure matches src/content/caseStudies.ts and the founder's portfolio.
 const PROOF = [
-  { metric: '280+ TB', label: 'data in production systems we have run' },
-  { metric: '8–16B', label: 'events ingested per day' },
-  { metric: '3.4×', label: 'faster dashboard queries (120s → <35s)' },
-  { metric: '~3×', label: 'faster AI report generation' },
+  { metric: '5+ yrs', label: 'building SaaS and AI products for US clients' },
+  { metric: '1,000–1,500', label: 'AI-written emails sent a day in production' },
+  { metric: '4', label: 'ERP partners integrated via APIs and Kafka' },
+  { metric: '40%+', label: 'faster dashboards from SQL tuning' },
 ]
 
 function ProofStrip() {
@@ -15,7 +15,7 @@ function ProofStrip() {
   const inView = useInView(ref, inViewConfig)
 
   return (
-    <section aria-label="Results at a glance" className="w-full border-y border-white/5 bg-surface">
+    <section aria-label="Founder track record" className="w-full border-y border-white/5 bg-surface">
       <div ref={ref} className="container-page py-10 sm:py-12">
         <motion.ul
           role="list"

@@ -1,6 +1,6 @@
 import { useRef } from 'react'
 import { m as motion, useInView } from 'framer-motion'
-import { TESTIMONIALS } from '../content/company'
+import { RECOMMENDATIONS_URL, TESTIMONIALS } from '../content/company'
 import { fadeUp, inViewConfig, stagger, staggerItem } from '../lib/motion'
 import SectionHeader from './SectionHeader'
 
@@ -18,13 +18,13 @@ function Testimonials() {
           initial="hidden"
           animate={inView ? 'visible' : 'hidden'}
           variants={fadeUp}
-          eyebrow="In Their Words"
+          eyebrow="Recommendations"
           heading={
             <>
-              From People We&apos;ve <span className="text-accent">Shipped With</span>
+              What People Say <span className="text-accent">About Our Founder</span>
             </>
           }
-          description="Feedback from clients, managers, and teammates on work our founder and network have delivered."
+          description="LinkedIn recommendations for Mathi from a US client-side lead, a former manager, and a senior colleague — from work before Brew Code Tech."
         />
 
         <motion.ul
@@ -49,6 +49,12 @@ function Testimonials() {
             </motion.li>
           ))}
         </motion.ul>
+
+        <p className="mt-8 text-center text-sm text-secondary">
+          <a href={RECOMMENDATIONS_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-white transition-colors hover:text-accent">
+            Read the full recommendations on LinkedIn →
+          </a>
+        </p>
       </div>
     </section>
   )

@@ -73,13 +73,13 @@ function Portfolio({ limit, asPage = false }: PortfolioProps) {
           animate={inView ? 'visible' : 'hidden'}
           variants={fadeUp}
           as={asPage ? 'h1' : 'h2'}
-          eyebrow="Our Experience"
+          eyebrow="Founder Experience"
           heading={
             <>
               Production Systems, <span className="text-accent">Real Numbers</span>
             </>
           }
-          description="Client work shipped by our founder and the engineers in our network — as part of client teams and as lead engineers. Client names are withheld out of respect for confidentiality; the numbers are real."
+          description="Production work our founder delivered for US clients as an engineer at a previous company, before starting Brew Code Tech. Client names are withheld out of respect for confidentiality; the numbers are real."
         />
 
         <motion.ul

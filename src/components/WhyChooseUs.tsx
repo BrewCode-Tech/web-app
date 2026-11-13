@@ -22,7 +22,7 @@ const REASONS: Reason[] = [
     icon: TbBrain,
     title: 'AI Where It Pays Off',
     description:
-      'LLM features shipped to production with guardrails, evals, and cost controls — and AI-assisted engineering that speeds up delivery, not just demos.',
+      'LLM features shipped to production with validation, model fallbacks, and cost controls — and AI-assisted engineering that speeds up delivery, not just demos.',
   },
   {
     icon: TbBuildingArch,

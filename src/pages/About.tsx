@@ -11,7 +11,7 @@ export function Component() {
       <Seo
         path="/about"
         title="About"
-        description="Brew Code Tech is a founder-led software studio in India. You work directly with the engineer building your product, backed by a network of engineers we've shipped production systems with."
+        description="Brew Code Tech is a founder-led software studio in India. You work directly with the engineer building your product, and the team grows only with engineers the founder vets personally."
       />
       <About asPage />
       <Founder />
