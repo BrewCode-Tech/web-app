@@ -4,8 +4,8 @@ import type { IconType } from 'react-icons'
 import { TbBrandGithub, TbClockHour4, TbLock } from 'react-icons/tb'
 import { ease, fadeUpWithDelay } from '../lib/motion'
 import { CAL_BOOKING_URL } from '../content/company'
+import { BrowserFrame, PhoneFrame, type Screen } from './DeviceFrame'
 import Eyebrow from './Eyebrow'
-import Terminal from './Terminal'
 
 // The three things teams worry about most when hiring outside help, answered up front.
 const TRUST_CHIPS: { icon: IconType; label: string }[] = [
@@ -13,6 +13,34 @@ const TRUST_CHIPS: { icon: IconType; label: string }[] = [
   { icon: TbClockHour4, label: 'Daily overlap with your hours' },
   { icon: TbLock, label: 'NDA before we talk details' },
 ]
+
+const WEB_SCREEN: Screen = {
+  src: '/products/billcheck.webp',
+  alt: 'BillCheck, our web app that turns a bill into checked data',
+  width: 1200,
+  height: 900,
+}
+const PHONE_SCREEN: Screen = {
+  src: '/products/mycircle360-feed.webp',
+  alt: 'MyCircle360, our community app, on a phone',
+  width: 540,
+  height: 1174,
+}
+
+/** Two of our own products: a web app behind, a mobile app in front. */
+function ProductVisual() {
+  return (
+    <motion.figure {...fadeUpWithDelay(0.4)} className="w-full max-w-xl">
+      <div className="relative pb-[14%] pr-[16%]">
+        <BrowserFrame screen={WEB_SCREEN} eager className="shadow-2xl shadow-black/60" />
+        <PhoneFrame screen={PHONE_SCREEN} eager className="!absolute bottom-0 right-0 w-[35%]" />
+      </div>
+      <figcaption className="mt-5 text-sm text-secondary">
+        Two of our own products: BillCheck on the web, MyCircle360 on mobile.
+      </figcaption>
+    </motion.figure>
+  )
+}
 
 function Hero() {
   return (
@@ -51,15 +79,15 @@ function Hero() {
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <div className="min-w-0">
             <Eyebrow {...fadeUpWithDelay(0.1)} className="mb-5">
-              Founder-led software engineering
+              Software &amp; SaaS company
             </Eyebrow>
 
             <h1 className="font-heading text-[2.25rem] font-bold leading-[1.08] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl">
-              Hire One Engineer.
+              We Build Software.
               <br />
-              Grow Into a{' '}
+              Yours and{' '}
               <span className="relative inline-block">
-                <span className="text-accent">Team.</span>
+                <span className="text-accent">Ours.</span>
                 <motion.span
                   initial={{ scaleX: 0 }}
                   animate={{ scaleX: 1 }}
@@ -74,9 +102,8 @@ function Hero() {
               {...fadeUpWithDelay(0.35)}
               className="mt-6 max-w-lg text-base leading-relaxed text-secondary sm:text-lg md:text-xl"
             >
-              Start with a senior engineer who builds your web, SaaS, data, and AI products — then
-              add vetted engineers when you&apos;re ready to grow. Working remotely, in your hours and
-              your repos.
+              We build web and mobile apps, add features to platforms you already run, and keep them
+              working well. We also build and run our own SaaS products.
             </motion.p>
 
             <motion.div {...fadeUpWithDelay(0.5)} className="mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row">
@@ -104,10 +131,10 @@ function Hero() {
                 </svg>
               </a>
               <Link
-                to="/work"
+                to="/products"
                 className="rounded-lg border border-white/10 px-5 py-3 text-center font-heading text-sm font-semibold text-white transition-colors hover:border-accent/60 hover:text-accent sm:text-base"
               >
-                See Our Work
+                See Our Products
               </Link>
             </motion.div>
 
@@ -126,7 +153,7 @@ function Hero() {
           </div>
 
           <div className="flex justify-center lg:justify-end">
-            <Terminal />
+            <ProductVisual />
           </div>
         </div>
       </div>

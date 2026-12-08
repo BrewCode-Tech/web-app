@@ -13,11 +13,11 @@ const outDir = `${root}public/og`
 
 // File names must match ogImageFor() in src/components/Seo.tsx.
 const PAGES = [
-  { file: 'home', eyebrow: 'Founder-led software engineering', title: 'Hire One Engineer. Grow Into a Team.', meta: 'Web · SaaS · Data · AI — remote, in your hours' },
-  { file: 'work', eyebrow: 'Our work', title: 'Production Systems, Real Numbers', meta: '280+ TB · 8–16B events a day · 3.4× faster queries' },
-  { file: 'products', eyebrow: 'Built in-house', title: 'Our Own Products', meta: 'AI search visibility · Document AI · OCR exam checking' },
+  { file: 'home', eyebrow: 'Software & SaaS company', title: 'We Build Software. Yours and Ours.', meta: 'Web · Mobile · AI · New features · Maintenance' },
+  { file: 'work', eyebrow: 'Founder experience', title: 'Production Systems, Real Numbers', meta: '1,000–1,500 AI emails a day · 4 ERP partners · 40%+ faster dashboards' },
+  { file: 'products', eyebrow: 'Built in-house', title: 'Our Own Products', meta: 'MyCircle360 · CiteCheck · BillCheck · ScoreCheck' },
   { file: 'how-we-work', eyebrow: 'How we work', title: 'Six Commitments, In Writing', meta: 'You own the code · Real overlap · No lock-in' },
-  { file: 'about', eyebrow: 'About', title: 'A Small Studio, Built on Big Systems', meta: 'Founder-led · Vetted engineer network' },
+  { file: 'about', eyebrow: 'About', title: 'A Small Company, Built on Big Systems', meta: 'Client software · Our own SaaS products' },
   { file: 'contact', eyebrow: 'Get in touch', title: 'Tell Us What You’re Building', meta: 'Free 30-minute call · Reply within one business day' },
   { file: 'privacy', eyebrow: 'Privacy', title: 'Privacy Policy', meta: 'What we collect, and how to have it removed' },
   ...CASE_STUDIES.map((study) => ({
@@ -55,7 +55,7 @@ function html({ eyebrow, title, meta, metric }, fonts) {
     .tech i { height: 2px; flex: 1; background: #2DD4BF; }
     .eyebrow { margin-top: auto; font-family: 'Space Grotesk'; font-weight: 500; font-size: 22px; letter-spacing: .14em;
       text-transform: uppercase; color: #2DD4BF; position: relative; }
-    h1 { font-family: 'Space Grotesk'; font-weight: 700; font-size: 68px; line-height: 1.06; margin-top: 18px; max-width: 980px; position: relative; }
+    h1 { font-family: 'Space Grotesk'; font-weight: 700; font-size: 68px; line-height: 1.06; margin-top: 18px; max-width: 980px; text-wrap: balance; position: relative; }
     .meta { margin-top: 26px; font-size: 26px; color: #B3B3B3; position: relative; }
     .metric { margin-top: 28px; display: flex; align-items: baseline; gap: 18px; position: relative; }
     .metric b { font-family: 'Space Grotesk'; font-size: 52px; color: #2DD4BF; }

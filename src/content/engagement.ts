@@ -23,8 +23,8 @@ export const ENGAGEMENT_MODELS: EngagementModel[] = [
   },
   {
     icon: TbUser,
-    name: 'Hire the founder',
-    bestFor: 'Ongoing product work where you want one senior engineer embedded in your team.',
+    name: 'Dedicated senior engineer',
+    bestFor: 'New features, fixes, and maintenance on a platform you already run, with the founder embedded in your team.',
     howItWorks: [
       'Works in your tools and rituals',
       'Fixed daily overlap with your team',

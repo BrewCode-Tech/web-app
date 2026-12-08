@@ -5,6 +5,7 @@ import Faq from '../components/Faq'
 import PageHeader from '../components/PageHeader'
 import Process from '../components/Process'
 import Seo from '../components/Seo'
+import TimezoneOverlap from '../components/TimezoneOverlap'
 import { FAQ_JSON_LD } from '../content/faq'
 
 export function Component() {
@@ -28,6 +29,7 @@ export function Component() {
       <EngagementModels />
       <Process />
       <BrewPromise />
+      <TimezoneOverlap />
       <Faq />
       <CtaBanner />
     </>

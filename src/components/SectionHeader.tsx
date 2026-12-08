@@ -22,7 +22,7 @@ function SectionHeader({
   return (
     <motion.div {...motionProps} className={className}>
       <Eyebrow className="mb-4">{eyebrow}</Eyebrow>
-      <Heading className="font-heading text-3xl font-bold leading-tight text-white sm:text-4xl md:text-5xl">
+      <Heading className="font-heading text-3xl font-bold leading-tight text-ink sm:text-4xl md:text-5xl">
         {heading}
       </Heading>
       <p className="mt-4 text-sm leading-relaxed text-secondary sm:text-base">{description}</p>

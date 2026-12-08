@@ -1,6 +1,6 @@
 # Brew Code Tech — Website
 
-Marketing site for **Brew Code Tech**, a founder-led software studio: hire one senior engineer, grow into a team.
+Marketing site for **Brew Code Tech**, a founder-led software company that builds for clients and makes its own SaaS products.
 Live: https://brewcodetech.com/
 
 A multi-page React site where every route is **pre-rendered to static HTML** at build time
@@ -23,12 +23,12 @@ It's hosted free on **Cloudflare Pages**, and a small Pages Function handles the
 
 | Route              | File                         | What's on it |
 | ------------------ | ---------------------------- | ------------ |
-| `/`                | `src/pages/Home.tsx`         | Hero, proof strip, services, featured work, Brew Promise, timezone overlap, founder, CTA |
+| `/`                | `src/pages/Home.tsx`         | Hero, proof strip, own products, services, featured work, founder, recommendations, CTA |
 | `/work`            | `src/pages/Work.tsx`         | All case studies |
 | `/work/:slug`      | `src/pages/CaseStudy.tsx`    | One case study (one page per entry in `caseStudies.ts`) |
 | `/products`        | `src/pages/Products.tsx`     | Our own products |
-| `/how-we-work`     | `src/pages/HowWeWork.tsx`    | Engagement models, process, Brew Promise, FAQ |
-| `/about`           | `src/pages/About.tsx`        | Studio story, founder, engineer network, why us |
+| `/how-we-work`     | `src/pages/HowWeWork.tsx`    | Engagement models, process, Brew Promise, timezone overlap, FAQ |
+| `/about`           | `src/pages/About.tsx`        | Company story, founder, engineer network, why us |
 | `/contact`         | `src/pages/Contact.tsx`      | Project-brief form + booking link |
 | `/privacy`         | `src/pages/Privacy.tsx`      | Privacy policy (linked from the footer and contact form) |
 | anything else      | `src/pages/NotFound.tsx`     | Rendered to `dist/404.html` |
@@ -40,7 +40,9 @@ All copy that changes over time lives in `src/content/`. Components just render 
 - **Add a project:** append to `CASE_STUDIES` in `src/content/caseStudies.ts`. The `/work` page,
   its detail page, the sitemap, and `llms.txt` pick it up automatically.
 - **Add one of our own products:** append to `PRODUCTS` in `src/content/products.ts` (set `url` once
-  it's public). It appears on `/products`.
+  it's public). It appears on `/products` and the home page. `featured` gives it the wide card, and
+  `upcoming` keeps it out of search-engine data. Logos and screenshots go in
+  `public/products/` (WebP, made-up data only).
 - **After changing case studies or products,** set `CONTENT_UPDATED` in `src/content/company.ts` to
   today's date. It's shown as "Last updated" and sent to search engines.
 - **Founder, email, booking link, working hours, testimonials, rates:** `src/content/company.ts`.
@@ -55,6 +57,8 @@ Search for `TODO(content)` to find every placeholder that needs a real answer be
 
 ## Brand assets
 
+- **Colours:** dark by default. Add `theme-cream` to a section for the coffee-cream look; inside it use
+  `text-ink` and `border-line` instead of white. Values are in `src/styles/globals.css`.
 - **Logo:** `src/components/Logo.tsx` (inline SVG mark + wordmark, used in the navbar and footer).
   The same mark lives in `public/logo-mark.svg`, and on a dark tile in `public/favicon.svg`.
   `favicon-32x32.png`, `apple-touch-icon.png`, and `icon-512.png` are rendered from those SVGs.

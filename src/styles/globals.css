@@ -10,6 +10,26 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --background: 9 9 9; /* #090909 */
+    --surface: 20 20 20; /* #141414 */
+    --accent: 45 212 191; /* #2DD4BF */
+    --secondary: 179 179 179; /* #B3B3B3 */
+    --ink: 255 255 255;
+    --line: 255 255 255;
+  }
+
+  /* Coffee-cream sections. Inside one, use text-ink and border-line, not text-white and border-white. */
+  .theme-cream {
+    --background: 246 239 228; /* #F6EFE4 */
+    --surface: 255 252 247; /* #FFFCF7 */
+    --accent: 13 107 100; /* #0D6B64: the brand teal is too faint on cream */
+    --secondary: 92 79 68; /* #5C4F44 */
+    --ink: 42 31 23; /* #2A1F17 */
+    --line: 42 31 23;
+    color: rgb(var(--ink));
+  }
+
   html {
     @apply scroll-smooth;
     scroll-padding-top: 4rem;
@@ -123,9 +143,6 @@
   }
   .btn-primary:hover {
     opacity: 0.85;
-  }
-  .btn-primary:focus-visible {
-    outline-color: theme('colors.background');
   }
 
   .logo-steam {

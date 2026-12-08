@@ -1,7 +1,7 @@
 {
   "name": "Brew Code Tech",
   "short_name": "Brew Code Tech",
-  "description": "Brew Code Tech is a software development studio building reliable web, mobile, and AI-powered products.",
+  "description": "Brew Code Tech builds web, mobile, and AI software for clients, and its own SaaS products.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#090909",

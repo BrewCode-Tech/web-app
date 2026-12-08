@@ -19,7 +19,7 @@ export const GITHUB_URL = 'https://github.com/BrewCode-Tech'
  * When the case studies and products were last reviewed (ISO date). Shown as "Last updated"
  * on case study pages and sent to search engines, so bump it only when that content changes.
  */
-export const CONTENT_UPDATED = '2026-11-04'
+export const CONTENT_UPDATED = '2026-12-08'
 
 /**
  * Hours we are reliably online, in IST (UTC+5:30, no daylight saving).
@@ -39,11 +39,11 @@ export interface Founder {
 
 export const FOUNDER: Founder = {
   name: 'Mathivanan S',
-  title: 'Founder & Lead Engineer',
+  title: 'Founder & CEO',
   photo: '/founder.jpg',
   linkedin: 'https://www.linkedin.com/in/mathi-s/',
   github: 'https://github.com/mathi1322',
-  note: "When you work with Brew Code Tech, you talk to me — not a sales rep. I scope the work, write the code, and stay accountable for every release. When a project needs more hands, I bring in engineers I've vetted personally, and I stay on to lead them.",
+  note: "I started Brew Code Tech to build software people rely on, for our clients and in our own products. I scope the work, write the code, and stay accountable for every release. When a project needs more hands, I bring in engineers I've vetted and lead them myself.",
 }
 
 export interface Testimonial {

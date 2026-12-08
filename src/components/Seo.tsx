@@ -26,10 +26,10 @@ const ORGANIZATION = {
   logo: `${SITE_URL}/icon-512.png`,
   image: DEFAULT_OG_IMAGE,
   description:
-    'Founder-led software development studio in India building web, SaaS, data, and AI products for teams worldwide — start with one senior engineer, grow into a team.',
+    'Founder-led software company in India. Builds web, mobile, and AI software for clients worldwide, adds features to and maintains existing platforms, and makes its own SaaS products.',
   areaServed: 'Worldwide',
   address: { '@type': 'PostalAddress', addressCountry: 'IN' },
-  knowsAbout: ['Web development', 'SaaS', 'AI integration', 'Data engineering', 'Test automation'],
+  knowsAbout: ['Web development', 'Mobile app development', 'Software maintenance', 'SaaS', 'AI integration', 'Data engineering', 'Test automation'],
   sameAs: [GITHUB_URL],
   founder: {
     '@type': 'Person',

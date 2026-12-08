@@ -86,7 +86,9 @@ export default defineConfig({
     // /work → dist/work.html. Cloudflare Pages (and GitHub Pages) serve that at /work
     // with no trailing-slash redirect, matching the canonical URLs.
     dirStyle: 'flat',
-    script: 'async',
+    // Not 'async': the app must run after the inline script at the end of <body> that sets
+    // __VITE_REACT_SSG_HASH__. When it ran first, the page stayed blank.
+    script: 'defer',
     // Also render the catch-all route to dist/404.html, which static hosts serve
     // for unknown URLs (it's marked noindex, so it stays out of the sitemap).
     includedRoutes: (paths) => [...paths, '/404'],

@@ -79,11 +79,15 @@ function About({ asPage = false }: AboutProps) {
               variants={fadeUp}
               className="font-heading text-3xl font-bold leading-tight text-white sm:text-4xl md:text-5xl"
             >
-              A Small Studio, <br className="hidden sm:block" /> Built on Big Systems
+              A Small Company, <br className="hidden sm:block" /> Built on Big Systems
             </Heading>
             <motion.p variants={fadeUp} className="mt-5 text-sm leading-relaxed text-secondary sm:text-base">
-              Brew Code Tech is a founder-led software studio in India. Our founder has spent 5+
-              years building production software for US clients — social media analytics,
+              Brew Code Tech is a founder-led software company in India. We build web and mobile
+              software for clients, improve platforms they already run, and make our own SaaS
+              products, including MyCircle360.
+            </motion.p>
+            <motion.p variants={fadeUp} className="mt-4 text-sm leading-relaxed text-secondary sm:text-base">
+              Our founder has spent 5+ years building production software for US clients — social media analytics,
               AI-powered sales automation, and enterprise integrations — most recently leading a
               team of four as the link between US stakeholders and engineers in India. We know what
               makes remote work go right, and what makes it go wrong.

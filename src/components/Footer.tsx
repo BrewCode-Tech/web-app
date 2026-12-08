@@ -67,8 +67,8 @@ function Footer() {
               <Logo size={44} />
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-secondary">
-              A founder-led software studio in {LOCATION}, building reliable web, SaaS,
-              data, and AI products for teams worldwide.
+              A founder-led software company in {LOCATION}. We build web, mobile, and AI software
+              for clients worldwide, and our own SaaS products.
             </p>
           </motion.div>
 

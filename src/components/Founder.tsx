@@ -20,7 +20,7 @@ function Founder() {
   const { name, title, photo, linkedin, note } = FOUNDER
 
   return (
-    <section id="founder" className="w-full bg-surface section-padding">
+    <section id="founder" className="theme-cream w-full bg-background section-padding">
       <div ref={ref} className="container-page">
         <motion.div
           initial="hidden"
@@ -28,23 +28,18 @@ function Founder() {
           variants={slideLeft}
           className="grid items-center gap-8 md:grid-cols-[auto,1fr] md:gap-12"
         >
-          <div className="relative mx-auto h-40 w-40 shrink-0 sm:h-48 sm:w-48 md:mx-0">
-            <div
-              aria-hidden="true"
-              className="absolute -inset-3 rounded-full"
-              style={{ background: 'radial-gradient(circle, rgba(45,212,191,0.18) 0%, transparent 70%)' }}
-            />
+          <div className="relative mx-auto h-56 w-56 shrink-0 sm:h-72 sm:w-72 md:mx-0">
             {photo ? (
               <img
                 src={photo}
                 alt={name ? `${name}, ${title}` : title}
-                width={192}
-                height={192}
+                width={288}
+                height={288}
                 loading="lazy"
-                className="relative h-full w-full rounded-full border border-white/10 object-cover"
+                className="relative h-full w-full rounded-3xl object-cover"
               />
             ) : (
-              <div className="relative flex h-full w-full items-center justify-center rounded-full border border-white/10 bg-background">
+              <div className="relative flex h-full w-full items-center justify-center rounded-3xl border border-line/10 bg-surface">
                 {name ? (
                   <span className="font-heading text-5xl font-bold text-accent">{initials(name)}</span>
                 ) : (
@@ -59,11 +54,11 @@ function Founder() {
               Who You&apos;ll Work With
             </Eyebrow>
             <motion.blockquote variants={fadeUp}>
-              <p className="font-heading text-xl font-medium leading-snug text-white sm:text-2xl">
+              <p className="font-heading text-xl font-medium leading-snug text-ink sm:text-2xl">
                 &ldquo;{note}&rdquo;
               </p>
               <footer className="mt-5 text-sm text-secondary">
-                {name ? <span className="font-semibold text-white">{name}</span> : null}
+                {name ? <span className="font-semibold text-ink">{name}</span> : null}
                 {name ? ' · ' : null}
                 {title}, {COMPANY_NAME}
               </footer>
@@ -88,7 +83,7 @@ function Founder() {
                   href={linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-lg border border-white/10 px-5 py-3 font-heading text-sm font-semibold text-white transition-colors hover:border-accent/60 hover:text-accent"
+                  className="inline-flex items-center gap-2 rounded-lg border border-line/20 px-5 py-3 font-heading text-sm font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
                 >
                   <TbBrandLinkedin aria-hidden="true" size={18} />
                   LinkedIn

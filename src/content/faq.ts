@@ -19,7 +19,7 @@ export const FAQ: FaqItem[] = [
   {
     question: 'How do our working hours overlap?',
     answer:
-      'We are based in India and keep a fixed daily overlap window with your team for calls, Slack, and pairing. The widget on our home page shows the exact overlap with your timezone.',
+      'We are based in India and keep a fixed daily overlap window with your team for calls, Slack, and pairing. The widget on our How We Work page shows the exact overlap with your timezone.',
   },
   {
     question: 'How do we communicate day to day?',

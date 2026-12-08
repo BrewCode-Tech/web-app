@@ -1,7 +1,18 @@
 import { useRef } from 'react'
 import { m as motion, useInView } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import type { IconType } from 'react-icons'
-import { TbBrain, TbBug, TbBulb, TbDatabase, TbDeviceMobile, TbWorldWww } from 'react-icons/tb'
+import {
+  TbBrain,
+  TbBug,
+  TbBulb,
+  TbDatabase,
+  TbDeviceMobile,
+  TbPuzzle,
+  TbRocket,
+  TbTool,
+  TbWorldWww,
+} from 'react-icons/tb'
 import { fadeUp, inViewConfig, stagger, staggerItem } from '../lib/motion'
 import SectionHeader from './SectionHeader'
 
@@ -10,6 +21,25 @@ interface Service {
   title: string
   description: string
 }
+
+// What a client can come to us for, whatever the technology.
+const WAYS_WE_HELP: Service[] = [
+  {
+    icon: TbRocket,
+    title: 'Build something new',
+    description: 'Web apps, SaaS products, and mobile apps, from first idea to launch.',
+  },
+  {
+    icon: TbPuzzle,
+    title: 'Add to what you have',
+    description: 'New features, integrations, and AI inside your existing platform.',
+  },
+  {
+    icon: TbTool,
+    title: 'Maintain and improve',
+    description: 'Bug fixes, upgrades, faster pages and queries, and better tests.',
+  },
+]
 
 const SERVICES: Service[] = [
   {
@@ -34,7 +64,7 @@ const SERVICES: Service[] = [
     icon: TbDeviceMobile,
     title: 'Mobile App Development',
     description:
-      'Cross-platform companion apps in React Native (Expo) that share a backend with your web product — events, messaging, and live location.',
+      'Cross-platform apps in Flutter and React Native (Expo) that share a backend with your web product — events, messaging, and live location.',
   },
   {
     icon: TbBug,
@@ -49,47 +79,6 @@ const SERVICES: Service[] = [
       'Structured requirements gathering, scoping, and stakeholder alignment before a single line of code — so the right thing gets built the first time.',
   },
 ]
-
-interface ServiceCardProps extends Service {
-  index: number
-}
-
-function ServiceCard({ icon: Icon, title, description, index }: ServiceCardProps) {
-  return (
-    <motion.li
-      variants={staggerItem}
-      whileHover={{ y: -4, transition: { duration: 0.2 } }}
-      className="group relative flex flex-col gap-4 overflow-hidden rounded-2xl border border-white/5 bg-surface p-6 transition-colors duration-300 hover:border-white/10 sm:p-7"
-    >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-12 -top-12 h-40 w-40 rounded-full opacity-0 transition-opacity duration-500 group-hover:opacity-100"
-        style={{ background: 'radial-gradient(circle, rgba(45,212,191,0.12) 0%, transparent 70%)' }}
-      />
-
-      <span
-        aria-hidden="true"
-        className="absolute right-5 top-4 font-heading text-4xl font-bold text-white/[0.04] transition-colors duration-300 group-hover:text-accent/10 sm:text-5xl"
-      >
-        {String(index + 1).padStart(2, '0')}
-      </span>
-
-      <div className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/5 bg-white/5 transition-colors duration-300 group-hover:border-accent/20 group-hover:bg-accent/10">
-        <Icon size={22} className="text-secondary transition-colors duration-300 group-hover:text-accent" />
-      </div>
-
-      <div className="relative flex flex-col gap-2">
-        <h3 className="font-heading text-base font-semibold text-white sm:text-lg">{title}</h3>
-        <p className="text-sm leading-relaxed text-secondary">{description}</p>
-      </div>
-
-      <div
-        aria-hidden="true"
-        className="absolute bottom-0 left-0 h-px w-0 bg-gradient-to-r from-accent/60 to-transparent transition-all duration-500 group-hover:w-full"
-      />
-    </motion.li>
-  )
-}
 
 function Services() {
   const ref = useRef<HTMLDivElement>(null)
@@ -113,15 +102,45 @@ function Services() {
 
         <motion.ul
           role="list"
+          aria-label="Ways we help"
           initial="hidden"
           animate={inView ? 'visible' : 'hidden'}
           variants={stagger(0.08)}
-          className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3"
+          className="mb-10 grid gap-6 border-y border-white/5 py-8 sm:mb-12 md:grid-cols-3 md:gap-8"
         >
-          {SERVICES.map((service, index) => (
-            <ServiceCard key={service.title} index={index} {...service} />
+          {WAYS_WE_HELP.map(({ icon: Icon, title, description }) => (
+            <motion.li key={title} variants={staggerItem} className="flex gap-4">
+              <Icon aria-hidden="true" size={24} className="mt-0.5 shrink-0 text-accent" />
+              <div className="min-w-0">
+                <h3 className="font-heading text-base font-semibold text-white sm:text-lg">{title}</h3>
+                <p className="mt-1 text-sm leading-relaxed text-secondary">{description}</p>
+              </div>
+            </motion.li>
           ))}
         </motion.ul>
+
+        <motion.ul
+          role="list"
+          initial="hidden"
+          animate={inView ? 'visible' : 'hidden'}
+          variants={stagger(0.08)}
+          className="grid gap-x-12 gap-y-9 sm:grid-cols-2 lg:grid-cols-3"
+        >
+          {SERVICES.map(({ icon: Icon, title, description }) => (
+            <motion.li key={title} variants={staggerItem}>
+              <Icon aria-hidden="true" size={22} className="text-secondary" />
+              <h3 className="mt-3 font-heading text-base font-semibold text-white sm:text-lg">{title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-secondary">{description}</p>
+            </motion.li>
+          ))}
+        </motion.ul>
+
+        <p className="mt-12 text-sm text-secondary">
+          Every project comes with six written commitments, from code ownership to no lock-in.{' '}
+          <Link to="/how-we-work" className="font-medium text-white transition-colors hover:text-accent">
+            See how we work →
+          </Link>
+        </p>
       </div>
     </section>
   )

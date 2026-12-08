@@ -12,7 +12,7 @@ function Testimonials() {
   if (TESTIMONIALS.length === 0) return null
 
   return (
-    <section id="testimonials" className="w-full bg-background section-padding">
+    <section id="testimonials" className="theme-cream w-full bg-background section-padding pt-0 sm:pt-0">
       <div ref={ref} className="container-page">
         <SectionHeader
           initial="hidden"
@@ -35,14 +35,14 @@ function Testimonials() {
           className="grid gap-4 md:grid-cols-2 md:gap-5 lg:grid-cols-3"
         >
           {TESTIMONIALS.map(({ quote, name, role }) => (
-            <motion.li key={name} variants={staggerItem} className="rounded-2xl border border-white/5 bg-surface p-6 sm:p-7">
+            <motion.li key={name} variants={staggerItem} className="rounded-2xl border border-line/10 bg-surface p-6 sm:p-7">
               <figure className="flex h-full flex-col">
                 <span aria-hidden="true" className="font-heading text-5xl leading-none text-accent/40">
                   &ldquo;
                 </span>
-                <blockquote className="mt-2 text-sm leading-relaxed text-white sm:text-base">{quote}</blockquote>
+                <blockquote className="mt-2 text-sm leading-relaxed text-ink sm:text-base">{quote}</blockquote>
                 <figcaption className="mt-auto pt-6 text-sm">
-                  <span className="font-semibold text-white">{name}</span>
+                  <span className="font-semibold text-ink">{name}</span>
                   <span className="block text-secondary">{role}</span>
                 </figcaption>
               </figure>
@@ -51,7 +51,7 @@ function Testimonials() {
         </motion.ul>
 
         <p className="mt-8 text-center text-sm text-secondary">
-          <a href={RECOMMENDATIONS_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-white transition-colors hover:text-accent">
+          <a href={RECOMMENDATIONS_URL} target="_blank" rel="noopener noreferrer" className="font-semibold text-accent underline-offset-4 hover:underline">
             Read the full recommendations on LinkedIn →
           </a>
         </p>

@@ -67,7 +67,7 @@ function WhyChooseUs() {
               Built Different, <span className="text-accent">By Design</span>
             </>
           }
-          description="There are a lot of dev shops out there. Here's what you get from a small, senior studio instead."
+          description="There are a lot of dev shops out there. Here's what you get from a small, senior company instead."
         />
 
         <motion.ul

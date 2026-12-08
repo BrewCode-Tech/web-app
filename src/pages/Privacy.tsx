@@ -38,7 +38,7 @@ export function Component() {
         <div className="container-page flex max-w-3xl flex-col gap-10">
           <Section title="Who we are">
             <p>
-              This website is run by {COMPANY_NAME}, a software development studio based in India and operated by{' '}
+              This website is run by {COMPANY_NAME}, a software company based in India and operated by{' '}
               {FOUNDER.name}. For anything about your data, email {email}.
             </p>
           </Section>

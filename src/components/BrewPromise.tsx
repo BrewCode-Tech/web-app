@@ -1,16 +1,10 @@
 import { useRef } from 'react'
 import { m as motion, useInView } from 'framer-motion'
-import { Link } from 'react-router-dom'
 import { BREW_PROMISE } from '../content/promise'
 import { fadeUp, inViewConfig, stagger, staggerItem } from '../lib/motion'
 import SectionHeader from './SectionHeader'
 
-interface BrewPromiseProps {
-  /** Show a "how we work" link under the grid (used on the home page). */
-  linkToDetails?: boolean
-}
-
-function BrewPromise({ linkToDetails = false }: BrewPromiseProps) {
+function BrewPromise() {
   const ref = useRef<HTMLDivElement>(null)
   const inView = useInView(ref, inViewConfig)
 
@@ -62,20 +56,6 @@ function BrewPromise({ linkToDetails = false }: BrewPromiseProps) {
             </motion.li>
           ))}
         </motion.ol>
-
-        {linkToDetails && (
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={inView ? { opacity: 1 } : {}}
-            transition={{ duration: 0.6, delay: 0.5 }}
-            className="mt-10 text-center text-sm text-secondary sm:mt-12"
-          >
-            Engagement models, process, and answers to common questions.{' '}
-            <Link to="/how-we-work" className="font-medium text-white transition-colors hover:text-accent">
-              See how we work →
-            </Link>
-          </motion.p>
-        )}
       </div>
     </section>
   )
