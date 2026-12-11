@@ -95,7 +95,7 @@ function CostCompare() {
                   max={5}
                   value={engineers}
                   onChange={(event) => setEngineers(Number(event.target.value))}
-                  className="accent-[#2DD4BF]"
+                  className="accent-[#4FD1C5]"
                 />
               </div>
               <div className="border-t border-white/5 pt-6">

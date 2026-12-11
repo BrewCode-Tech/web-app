@@ -115,10 +115,10 @@ function Navbar() {
             aria-label="Brew Code Tech — home"
             className="shrink-0"
           >
-            <Logo size={36} />
+            <Logo size={40} />
           </Link>
 
-          <ul className="hidden items-center gap-1 md:flex" role="list">
+          <ul className="hidden items-center gap-1 lg:flex" role="list">
             {NAV_LINKS.map(({ label, href }) => {
               const isActive = isActiveLink(pathname, href)
 
@@ -178,7 +178,7 @@ function Navbar() {
               aria-label={menuOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={menuOpen}
               aria-controls={DRAWER_ID}
-              className="flex h-10 w-10 flex-col items-center justify-center gap-[5px] rounded-lg transition-colors hover:bg-white/5 md:hidden"
+              className="flex h-10 w-10 flex-col items-center justify-center gap-[5px] rounded-lg transition-colors hover:bg-white/5 lg:hidden"
             >
               <motion.span
                 animate={menuOpen ? { rotate: 45, y: 6 } : { rotate: 0, y: 0 }}
@@ -211,7 +211,7 @@ function Navbar() {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.2 }}
               onClick={close}
-              className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm md:hidden"
+              className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm lg:hidden"
             />
 
             <motion.div
@@ -225,11 +225,11 @@ function Navbar() {
               animate={{ x: 0 }}
               exit={{ x: '100%' }}
               transition={{ duration: 0.3, ease }}
-              className="fixed right-0 top-0 z-50 flex h-full w-[min(16rem,85vw)] flex-col border-l border-white/5 bg-surface md:hidden"
+              className="fixed right-0 top-0 z-50 flex h-full w-[min(16rem,85vw)] flex-col border-l border-white/5 bg-surface lg:hidden"
             >
               <div className="flex h-16 shrink-0 items-center justify-between border-b border-white/5 px-5">
                 <Link to="/" onClick={close} aria-label="Brew Code Tech — home">
-                  <Logo size={30} />
+                  <Logo size={36} />
                 </Link>
                 <button
                   ref={closeButtonRef}

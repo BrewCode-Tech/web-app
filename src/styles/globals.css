@@ -13,7 +13,7 @@
   :root {
     --background: 9 9 9; /* #090909 */
     --surface: 20 20 20; /* #141414 */
-    --accent: 45 212 191; /* #2DD4BF */
+    --accent: 79 209 197; /* #4FD1C5 */
     --secondary: 179 179 179; /* #B3B3B3 */
     --ink: 255 255 255;
     --line: 255 255 255;
@@ -153,12 +153,12 @@
   }
 
   .cta-gradient-bg {
-    background: radial-gradient(ellipse at 50% 0%, rgba(45, 212, 191, 0.12) 0%, transparent 65%);
+    background: radial-gradient(ellipse at 50% 0%, rgba(79, 209, 197, 0.12) 0%, transparent 65%);
     animation: gradient-shift 4s ease-in-out infinite;
   }
 
   .cta-shimmer-line {
-    background: linear-gradient(90deg, transparent 0%, rgba(45, 212, 191, 0.6) 50%, transparent 100%);
+    background: linear-gradient(90deg, transparent 0%, rgba(79, 209, 197, 0.6) 50%, transparent 100%);
     background-size: 200% auto;
     animation: shimmer 3s linear infinite;
   }

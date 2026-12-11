@@ -31,7 +31,7 @@ const PAGES = [
 const font = async (pkg, file) =>
   (await readFile(`${root}node_modules/@fontsource/${pkg}/files/${file}`)).toString('base64')
 
-const mark = (await readFile(`${root}public/logo-mark.svg`, 'utf8')).replace('<svg ', '<svg width="72" height="72" ')
+const logo = (await readFile(`${root}src/assets/logo.svg`, 'utf8')).replace('<svg ', '<svg height="84" ')
 
 const escape = (text) => text.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`)
 
@@ -44,27 +44,23 @@ function html({ eyebrow, title, meta, metric }, fonts) {
     body { width: 1200px; height: 630px; background: #090909; color: #fff; font-family: Inter; padding: 72px 80px;
       display: flex; flex-direction: column; position: relative; overflow: hidden; }
     .glow { position: absolute; width: 760px; height: 760px; right: -220px; top: -260px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(45,212,191,.16) 0%, transparent 65%); }
+      background: radial-gradient(circle, rgba(79,209,197,.16) 0%, transparent 65%); }
     .grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
       linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 48px 48px;
       mask-image: radial-gradient(ellipse at 30% 40%, #000 0%, transparent 75%); }
-    .brand { display: flex; align-items: center; gap: 16px; position: relative; }
-    .word { font-family: 'Space Grotesk'; font-weight: 700; font-size: 34px; letter-spacing: .02em; text-transform: uppercase; line-height: 1; }
-    .tech { display: flex; align-items: center; gap: 10px; font-family: 'Space Grotesk'; font-weight: 500; font-size: 16px;
-      letter-spacing: .45em; text-transform: uppercase; color: rgba(255,255,255,.8); margin-top: 8px; }
-    .tech i { height: 2px; flex: 1; background: #2DD4BF; }
+    .brand { position: relative; }
+    .brand svg { display: block; }
     .eyebrow { margin-top: auto; font-family: 'Space Grotesk'; font-weight: 500; font-size: 22px; letter-spacing: .14em;
-      text-transform: uppercase; color: #2DD4BF; position: relative; }
+      text-transform: uppercase; color: #4FD1C5; position: relative; }
     h1 { font-family: 'Space Grotesk'; font-weight: 700; font-size: 68px; line-height: 1.06; margin-top: 18px; max-width: 980px; text-wrap: balance; position: relative; }
     .meta { margin-top: 26px; font-size: 26px; color: #B3B3B3; position: relative; }
     .metric { margin-top: 28px; display: flex; align-items: baseline; gap: 18px; position: relative; }
-    .metric b { font-family: 'Space Grotesk'; font-size: 52px; color: #2DD4BF; }
+    .metric b { font-family: 'Space Grotesk'; font-size: 52px; color: #4FD1C5; }
     .metric span { font-size: 26px; color: #B3B3B3; }
     .url { position: absolute; right: 80px; top: 86px; font-size: 22px; color: #B3B3B3; }
   </style></head><body>
     <div class="grid"></div><div class="glow"></div>
-    <div class="brand">${mark}<div><div class="word">Brew <span style="color:#2DD4BF">Code</span></div>
-      <div class="tech"><i></i>Tech<i></i></div></div></div>
+    <div class="brand">${logo}</div>
     <div class="url">brewcodetech.com</div>
     <p class="eyebrow">${escape(eyebrow)}</p>
     <h1>${escape(title)}</h1>

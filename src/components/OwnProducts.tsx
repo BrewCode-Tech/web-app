@@ -92,13 +92,13 @@ function FeaturedProduct({ logo, title, kind, status, summary, details, features
         </div>
       </div>
 
-      {/* MyCircle360 forest green. The phones run off the bottom edge on purpose. */}
-      <div className="relative flex h-[22rem] items-start justify-center gap-3 overflow-hidden bg-[#3F5A3A] px-4 pt-10 sm:h-[30rem] sm:gap-5 sm:px-8 lg:h-auto lg:min-h-[36rem]">
+      {/* MyCircle360 leaf green. The phones run off the bottom edge on purpose. */}
+      <div className="relative flex h-[22rem] items-start justify-center gap-3 overflow-hidden bg-[#1E6B43] px-4 pt-10 sm:h-[30rem] sm:gap-5 sm:px-8 lg:h-auto lg:min-h-[36rem] lg:items-end">
         {screens.map((screen, index) => (
           <PhoneFrame
             key={screen.src}
             screen={screen}
-            className={`w-[42%] max-w-[18rem] shrink-0 sm:w-[31%] lg:w-[46%] ${index === 1 ? '' : 'mt-14'}`}
+            className={`w-[42%] max-w-[18rem] shrink-0 sm:w-[31%] lg:w-[46%] ${index === 1 ? 'lg:-mb-10' : 'mt-14 lg:-mb-24'}`}
           />
         ))}
       </div>

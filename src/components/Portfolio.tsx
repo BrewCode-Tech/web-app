@@ -16,7 +16,7 @@ function CaseStudyCard({ slug, icon: Icon, role, title, summary, highlight, sect
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -left-12 -top-12 h-40 w-40 rounded-full opacity-0 transition-opacity duration-500 group-hover:opacity-100"
-        style={{ background: 'radial-gradient(circle, rgba(45,212,191,0.12) 0%, transparent 70%)' }}
+        style={{ background: 'radial-gradient(circle, rgba(79,209,197,0.12) 0%, transparent 70%)' }}
       />
 
       <Link to={`/work/${slug}`} className="relative flex h-full flex-col gap-5 p-6 sm:p-7">

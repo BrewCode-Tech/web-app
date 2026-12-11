@@ -40,6 +40,15 @@ const ORGANIZATION = {
   },
 }
 
+// Tells Google which name to show for the site in search results.
+const WEBSITE = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: COMPANY_NAME,
+  alternateName: ['BrewCode Tech', 'BrewCodeTech'],
+  url: `${SITE_URL}/`,
+}
+
 function Seo({ title, description, path, jsonLd = [], noindex = false }: SeoProps) {
   const fullTitle = path === '/' ? title : `${title} — ${COMPANY_NAME}`
   const url = `${SITE_URL}${path}`
@@ -66,7 +75,7 @@ function Seo({ title, description, path, jsonLd = [], noindex = false }: SeoProp
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={image} />
 
-      {[ORGANIZATION, ...jsonLd].map((data, index) => (
+      {[ORGANIZATION, ...(path === '/' ? [WEBSITE] : []), ...jsonLd].map((data, index) => (
         <script key={index} type="application/ld+json">
           {JSON.stringify(data)}
         </script>

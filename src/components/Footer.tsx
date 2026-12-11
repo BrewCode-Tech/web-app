@@ -64,7 +64,7 @@ function Footer() {
         >
           <motion.div variants={fadeUp} className="sm:col-span-2 lg:col-span-1">
             <Link to="/" aria-label="Brew Code Tech — home" className="inline-block">
-              <Logo size={44} />
+              <Logo size={52} />
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-secondary">
               A founder-led software company in {LOCATION}. We build web, mobile, and AI software

@@ -21,8 +21,8 @@ const WEB_SCREEN: Screen = {
   height: 900,
 }
 const PHONE_SCREEN: Screen = {
-  src: '/products/mycircle360-feed.webp',
-  alt: 'MyCircle360, our community app, on a phone',
+  src: '/products/mycircle360-home.webp',
+  alt: 'MyCircle360 home screen on a phone, with the next event, a notice from the committee, and a payment due',
   width: 540,
   height: 1174,
 }
@@ -67,12 +67,12 @@ function Hero() {
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -left-32 -top-32 h-[500px] w-[500px] rounded-full"
-        style={{ background: 'radial-gradient(circle, rgba(45,212,191,0.07) 0%, transparent 70%)' }}
+        style={{ background: 'radial-gradient(circle, rgba(79,209,197,0.07) 0%, transparent 70%)' }}
       />
       <div
         aria-hidden="true"
         className="pointer-events-none absolute bottom-0 right-0 h-[400px] w-[400px] rounded-full"
-        style={{ background: 'radial-gradient(circle, rgba(45,212,191,0.05) 0%, transparent 70%)' }}
+        style={{ background: 'radial-gradient(circle, rgba(79,209,197,0.05) 0%, transparent 70%)' }}
       />
 
       <div className="container-page relative z-10 py-12 sm:py-24">

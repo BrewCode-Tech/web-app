@@ -13,7 +13,7 @@ function BrewPromise() {
       <div
         aria-hidden="true"
         className="pointer-events-none absolute left-1/2 top-0 h-[420px] w-[720px] max-w-full -translate-x-1/2"
-        style={{ background: 'radial-gradient(ellipse at 50% 0%, rgba(45,212,191,0.10) 0%, transparent 70%)' }}
+        style={{ background: 'radial-gradient(ellipse at 50% 0%, rgba(79,209,197,0.10) 0%, transparent 70%)' }}
       />
 
       <div ref={ref} className="container-page relative">

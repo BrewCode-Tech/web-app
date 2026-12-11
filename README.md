@@ -59,9 +59,11 @@ Search for `TODO(content)` to find every placeholder that needs a real answer be
 
 - **Colours:** dark by default. Add `theme-cream` to a section for the coffee-cream look; inside it use
   `text-ink` and `border-line` instead of white. Values are in `src/styles/globals.css`.
-- **Logo:** `src/components/Logo.tsx` (inline SVG mark + wordmark, used in the navbar and footer).
-  The same mark lives in `public/logo-mark.svg`, and on a dark tile in `public/favicon.svg`.
-  `favicon-32x32.png`, `apple-touch-icon.png`, and `icon-512.png` are rendered from those SVGs.
+- **Logo:** `src/assets/logo.svg` (cup + wordmark, from the BrewCode Tech logo pack), shown by
+  `src/components/Logo.tsx` in the navbar and footer and on the social preview images.
+  The cup alone is in `public/logo-mark.svg`, and on a dark tile in `public/favicon.svg`.
+  `favicon-32x32.png` is rendered from that favicon. `apple-touch-icon.png` and `icon-512.png` are the
+  pack's app icon. The site's accent teal, `#4FD1C5`, is the logo's.
 - **Social preview images:** every page has its own 1200×630 image in `public/og/`, used for
   LinkedIn, WhatsApp, Slack, and X link previews. They are generated, not hand-made. After adding a
   case study or renaming a page, run:

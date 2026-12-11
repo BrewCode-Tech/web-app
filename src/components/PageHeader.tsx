@@ -17,7 +17,7 @@ function PageHeader({ eyebrow, title, description, children }: PageHeaderProps) 
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -left-32 -top-32 h-[460px] w-[460px] rounded-full"
-        style={{ background: 'radial-gradient(circle, rgba(45,212,191,0.07) 0%, transparent 70%)' }}
+        style={{ background: 'radial-gradient(circle, rgba(79,209,197,0.07) 0%, transparent 70%)' }}
       />
       <div className="container-page relative">
         <Eyebrow {...fadeUpWithDelay(0.05)} className="mb-4">

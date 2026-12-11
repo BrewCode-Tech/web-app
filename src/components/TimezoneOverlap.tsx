@@ -178,7 +178,7 @@ function TimezoneOverlap() {
             </div>
             <div className="relative h-7 rounded-md bg-white/[0.03]">
               <Band segments={result.ours} className="bg-accent/25" />
-              <Band segments={result.overlap} className="bg-accent shadow-[0_0_16px_rgba(45,212,191,0.35)]" />
+              <Band segments={result.overlap} className="bg-accent shadow-[0_0_16px_rgba(79,209,197,0.35)]" />
             </div>
 
             <div className="relative mt-2 h-4 text-[10px] text-secondary sm:text-xs" aria-hidden="true">
